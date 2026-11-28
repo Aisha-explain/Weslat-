@@ -1,0 +1,195 @@
+
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>وصلت؟ | افهمها بطريقتك</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background: #f5f6fc;
+      color: #202447;
+    }
+
+    header {
+      background: white;
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 15px #0000000b;
+    }
+
+    .logo {
+      color: #6655ce;
+      font-size: 30px;
+      font-weight: bold;
+    }
+
+    .tagline {
+      color: #777;
+      font-size: 13px;
+      margin-top: 5px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 75px 20px 45px;
+      background: linear-gradient(135deg, #eeeaff, #e7f2ff);
+    }
+
+    .hero h1 {
+      font-size: 43px;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 span {
+      color: #6655ce;
+    }
+
+    .hero p {
+      color: #686982;
+      font-size: 17px;
+      line-height: 1.9;
+    }
+
+    .container {
+      max-width: 950px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 25px;
+    }
+
+    .subjects {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .subject {
+      background: white;
+      padding: 28px 15px;
+      border-radius: 18px;
+      text-align: center;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: .2s;
+      box-shadow: 0 5px 18px #25204d0a;
+    }
+
+    .subject:hover {
+      border-color: #8879e8;
+      transform: translateY(-4px);
+    }
+
+    .subject .emoji {
+      font-size: 37px;
+      margin-bottom: 12px;
+    }
+
+    .subject h3 {
+      font-size: 18px;
+    }
+
+    .coming {
+      text-align: center;
+      background: white;
+      padding: 25px;
+      border-radius: 18px;
+      margin-top: 35px;
+      color: #777;
+      line-height: 2;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #888;
+      font-size: 13px;
+    }
+
+    @media(max-width: 500px) {
+      .hero h1 { font-size: 32px; }
+      .subjects { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div>
+      <div class="logo">وصلت؟ ✨</div>
+      <div class="tagline">افهمها بطريقتك</div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>الدراسة صارت <span>أسهل!</span></h1>
+    <p>
+      اختاري مادتك ودرسك، وشاهدي شرحاً
+      مرسوماً ومتحركاً مع صوت يوضح لك كل فكرة.
+    </p>
+  </section>
+
+  <main class="container">
+    <h2 class="section-title">اختاري المادة 📚</h2>
+
+    <div class="subjects">
+      <div class="subject">
+        <div class="emoji">📐</div>
+        <h3>الرياضيات</h3>
+      </div>
+
+      <div class="subject">
+        <div class="emoji">🔬</div>
+        <h3>العلوم</h3>
+      </div>
+
+      <div class="subject">
+        <div class="emoji">📖</div>
+        <h3>اللغة العربية</h3>
+      </div>
+
+      <div class="subject">
+        <div class="emoji">🌍</div>
+        <h3>اللغة الإنجليزية</h3>
+      </div>
+
+      <div class="subject">
+        <div class="emoji">🇫🇷</div>
+        <h3>اللغة الفرنسية</h3>
+      </div>
+
+      <div class="subject">
+        <div class="emoji">🌏</div>
+        <h3>الاجتماعيات</h3>
+      </div>
+    </div>
+
+    <div class="coming">
+      <h3>✨ رحلتك مع الفهم تبدأ هنا</h3>
+      قريباً: فيديوهات تعليمية مرسومة ومتحركة
+      مع شرح صوتي لكل درس.
+    </div>
+  </main>
+
+  <footer>
+    وصلت؟ | افهمها بطريقتك © 2026
+  </footer>
+
+</body>
+</html>
