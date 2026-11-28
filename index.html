@@ -158,26 +158,24 @@
         <div class="emoji">🔬</div>
         <h3>العلوم</h3>
       </div>
-      
-<!-- قسم العلوم -->
-<div class="subject-group">
-  <button type="button" class="science-btn" onclick="toggleScience()">
-    علوم
-  </button>
+      <div class="subject" id="science-box" onclick="toggleScienceOptions()" style="cursor: pointer;">
+  <div class="emoji">🔬</div>
+  <h3>العلوم</h3>
+</div>
 
-  <ul id="science-subjects" class="sub-list" style="display: none;">
-    <li><a href="#chemistry">كيمياء</a></li>
-    <li><a href="#physics">فيزياء</a></li>
-    <li><a href="#biology">أحياء</a></li>
-  </ul>
+<div id="science-options" style="display: none; margin-top: 10px;">
+  <button type="button">فيزياء</button>
+  <button type="button">كيمياء</button>
+  <button type="button">أحياء</button>
 </div>
 
 <script>
-  function toggleScience() {
-    const menu = document.getElementById("science-subjects");
-    menu.style.display = (menu.style.display === "none") ? "block" : "none";
+  function toggleScienceOptions() {
+    const options = document.getElementById("science-options");
+    options.style.display = options.style.display === "none" ? "block" : "none";
   }
 </script>
+
       <div class="subject">
         <div class="emoji">📖</div>
         <h3>اللغة العربية</h3>
